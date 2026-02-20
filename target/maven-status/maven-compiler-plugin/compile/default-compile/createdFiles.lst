@@ -1,0 +1,11 @@
+main\parsers\XmlParser.class
+main\parsers\CsvParser.class
+main\parsers\XmlParser$XmlRecordsWrapper.class
+main\converter\Record.class
+main\parsers\DataParser.class
+main\exceptions\ValidationException.class
+main\Main.class
+main\parsers\JsonParser.class
+main\exceptions\FileProcessingException.class
+main\exceptions\ParseException.class
+main\services\ConverterService.class

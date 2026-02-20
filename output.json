@@ -1,0 +1,31 @@
+[ {
+  "id" : "1",
+  "name" : "John Doe",
+  "email" : "john.doe@example.com",
+  "phone" : "123-456-7890",
+  "address" : "123 Main Street"
+}, {
+  "id" : "2",
+  "name" : "Jane Smith",
+  "email" : "jane.smith@example.com",
+  "phone" : "987-654-3210",
+  "address" : "456 Oak Avenue"
+}, {
+  "id" : "3",
+  "name" : "Alice Johnson",
+  "email" : "alice.j@example.com",
+  "phone" : "555-0123",
+  "address" : "789 Pine Road"
+}, {
+  "id" : "4",
+  "name" : "Bob Wilson",
+  "email" : "bob.wilson@example.com",
+  "phone" : "555-0456",
+  "address" : "321 Elm Court"
+}, {
+  "id" : "5",
+  "name" : "Carol Davis",
+  "email" : "carol.d@example.com",
+  "phone" : "555-0789",
+  "address" : "654 Maple Drive"
+} ]

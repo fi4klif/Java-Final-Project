@@ -1,0 +1,37 @@
+<records>
+  <record>
+    <id>1</id>
+    <name>John Doe</name>
+    <email>john.doe@example.com</email>
+    <phone>123-456-7890</phone>
+    <address>123 Main Street</address>
+  </record>
+  <record>
+    <id>2</id>
+    <name>Jane Smith</name>
+    <email>jane.smith@example.com</email>
+    <phone>987-654-3210</phone>
+    <address>456 Oak Avenue</address>
+  </record>
+  <record>
+    <id>3</id>
+    <name>Alice Johnson</name>
+    <email>alice.j@example.com</email>
+    <phone>555-0123</phone>
+    <address>789 Pine Road</address>
+  </record>
+  <record>
+    <id>4</id>
+    <name>Bob Wilson</name>
+    <email>bob.wilson@example.com</email>
+    <phone>555-0456</phone>
+    <address>321 Elm Court</address>
+  </record>
+  <record>
+    <id>5</id>
+    <name>Carol Davis</name>
+    <email>carol.d@example.com</email>
+    <phone>555-0789</phone>
+    <address>654 Maple Drive</address>
+  </record>
+</records>
